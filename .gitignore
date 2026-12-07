@@ -1,0 +1,19 @@
+.env
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environment and its cache at the repository root
+/Lib/
+/Scripts/
+/etc/
+/share/
+/pyvenv.cfg
+/.lock
+/CACHEDIR.TAG
+
+# Generated outputs
+/db/
+/models/
+/data/processed/
+/numerical_feature_boxplots.png
